@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://swatantra.github.io/swatantra-portfolio",
+  "homepage": "https://swatantra109.github.io/swatantra-portfolio",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
